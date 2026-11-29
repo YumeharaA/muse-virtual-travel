@@ -1,16 +1,16 @@
 {
   "latest": {
-    "photo": "photos/muse-enoshima-seacandle-01.jpg",
-    "date": "2026-11-28T17:58:12+09:00",
-    "latitude": 35.2995,
-    "longitude": 139.4788,
-    "location": "江の島シーキャンドル",
-    "city": "藤沢市",
+    "photo": "photos/muse-chigasaki-southern-01.jpg",
+    "date": "2026-11-29T17:58:51+09:00",
+    "latitude": 35.3245,
+    "longitude": 139.4185,
+    "location": "茅ヶ崎サザンビーチ",
+    "city": "茅ヶ崎市",
     "country": "日本",
     "heading": 90,
-    "comment": "シーキャンドルの展望デッキで、湘南の宝石のイルミネーションを見上げたよ。灯台からこぼれる青白い光と、相模湾の向こうの夜景。手には江の島名物のたこせんべい。11月28日の一日の終わりを、光の海の真ん中で迎えた。",
+    "comment": "サザンビーチの大きなCのモニュメントの前で、拾った薄いピンク色の貝殻を手に一枚。Cの輪の向こうには江の島とシーキャンドル、夕方の海が広がってた。11月29日の一日の終わりを、サザンの聖地で迎えた。",
     "background": "generated",
-    "background_source": "AI-generated Enoshima Sea Candle observation lighthouse in the early evening in late November, 'Shonan no Hoseki' winter illumination lights glowing blue and white around the tower and garden, lighthouse lit against the deep blue dusk sky, Sagami Bay and the Shonan coastline in the background, MUSE on the observation deck looking up at the illuminated lighthouse holding a freshly bought octopus rice cracker (tako-senbei) souvenir, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
+    "background_source": "AI-generated Chigasaki Southern Beach in late November afternoon, the big white 'C' monument (Southern All Stars 'Southern C') on the sand, Enoshima island and the Sea Candle lighthouse across the sea, soft evening light, fallen leaves low near the ground, MUSE beside the monument holding a small pale pink seashell she picked up on the beach, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
   },
   "photos": [
     {
@@ -376,6 +376,19 @@
       "comment": "シーキャンドルの展望デッキで、湘南の宝石のイルミネーションを見上げたよ。灯台からこぼれる青白い光と、相模湾の向こうの夜景。手には江の島名物のたこせんべい。11月28日の一日の終わりを、光の海の真ん中で迎えた。",
       "background": "generated",
       "background_source": "AI-generated Enoshima Sea Candle observation lighthouse in the early evening in late November, 'Shonan no Hoseki' winter illumination lights glowing blue and white around the tower and garden, lighthouse lit against the deep blue dusk sky, Sagami Bay and the Shonan coastline in the background, MUSE on the observation deck looking up at the illuminated lighthouse holding a freshly bought octopus rice cracker (tako-senbei) souvenir, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
+    },
+    {
+      "photo": "photos/muse-chigasaki-southern-01.jpg",
+      "date": "2026-11-29T17:58:51+09:00",
+      "latitude": 35.3245,
+      "longitude": 139.4185,
+      "location": "茅ヶ崎サザンビーチ",
+      "city": "茅ヶ崎市",
+      "country": "日本",
+      "heading": 90,
+      "comment": "サザンビーチの大きなCのモニュメントの前で、拾った薄いピンク色の貝殻を手に一枚。Cの輪の向こうには江の島とシーキャンドル、夕方の海が広がってた。11月29日の一日の終わりを、サザンの聖地で迎えた。",
+      "background": "generated",
+      "background_source": "AI-generated Chigasaki Southern Beach in late November afternoon, the big white 'C' monument (Southern All Stars 'Southern C') on the sand, Enoshima island and the Sea Candle lighthouse across the sea, soft evening light, fallen leaves low near the ground, MUSE beside the monument holding a small pale pink seashell she picked up on the beach, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
     }
   ]
 }
