@@ -5374,7 +5374,13 @@
           "streetview": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.3245,139.4185"
         }
       ],
-      "avatar_photo": null
+      "avatar_photo": {
+        "file": "photos/muse-chigasaki-southern-01.jpg",
+        "lat": 35.3245,
+        "lng": 139.4185,
+        "location": "茅ヶ崎サザンビーチ",
+        "time": "14:05"
+      }
     }
   ]
 }
