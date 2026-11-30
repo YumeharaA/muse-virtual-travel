@@ -7309,7 +7309,13 @@
      "streetview": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.3364,139.3446"
     }
    ],
-   "avatar_photo": null
+   "avatar_photo": {
+    "file": "photos/muse-hiratsuka-hachiman-01.jpg",
+    "lat": 35.3364,
+    "lng": 139.3446,
+    "location": "平塚八幡宮",
+    "time": "13:55"
+   }
   }
  ]
 }
