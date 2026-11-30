@@ -1,16 +1,16 @@
 {
   "latest": {
-    "photo": "photos/muse-chigasaki-southern-01.jpg",
-    "date": "2026-11-29T17:58:51+09:00",
-    "latitude": 35.3245,
-    "longitude": 139.4185,
-    "location": "茅ヶ崎サザンビーチ",
-    "city": "茅ヶ崎市",
+    "photo": "photos/muse-hiratsuka-hachiman-01.jpg",
+    "date": "2026-11-30T17:58:08+09:00",
+    "latitude": 35.3364,
+    "longitude": 139.3446,
+    "location": "平塚八幡宮",
+    "city": "平塚市",
     "country": "日本",
     "heading": 90,
-    "comment": "サザンビーチの大きなCのモニュメントの前で、拾った薄いピンク色の貝殻を手に一枚。Cの輪の向こうには江の島とシーキャンドル、夕方の海が広がってた。11月29日の一日の終わりを、サザンの聖地で迎えた。",
+    "comment": "平塚八幡宮の参道で一枚。手には平塚名物の都まんじゅう。朱い鳥居と金色のイチョウ、境内の静けさ——11月30日の一日の終わりを、相模国の一之宮にほど近い八幡さまで迎えた。",
     "background": "generated",
-    "background_source": "AI-generated Chigasaki Southern Beach in late November afternoon, the big white 'C' monument (Southern All Stars 'Southern C') on the sand, Enoshima island and the Sea Candle lighthouse across the sea, soft evening light, fallen leaves low near the ground, MUSE beside the monument holding a small pale pink seashell she picked up on the beach, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
+    "background_source": "AI-generated Hiratsuka Hachimangu shrine in late November afternoon, vermilion torii gate and honden, golden ginkgo trees, fallen leaves low near the ground, stone monument inscribed Hiratsuka Hachimangu, MUSE on the stone approach holding a Miyako manju souvenir and looking up at the shrine, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
   },
   "photos": [
     {
@@ -389,6 +389,19 @@
       "comment": "サザンビーチの大きなCのモニュメントの前で、拾った薄いピンク色の貝殻を手に一枚。Cの輪の向こうには江の島とシーキャンドル、夕方の海が広がってた。11月29日の一日の終わりを、サザンの聖地で迎えた。",
       "background": "generated",
       "background_source": "AI-generated Chigasaki Southern Beach in late November afternoon, the big white 'C' monument (Southern All Stars 'Southern C') on the sand, Enoshima island and the Sea Candle lighthouse across the sea, soft evening light, fallen leaves low near the ground, MUSE beside the monument holding a small pale pink seashell she picked up on the beach, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
+    },
+    {
+      "photo": "photos/muse-hiratsuka-hachiman-01.jpg",
+      "date": "2026-11-30T17:58:08+09:00",
+      "latitude": 35.3364,
+      "longitude": 139.3446,
+      "location": "平塚八幡宮",
+      "city": "平塚市",
+      "country": "日本",
+      "heading": 90,
+      "comment": "平塚八幡宮の参道で一枚。手には平塚名物の都まんじゅう。朱い鳥居と金色のイチョウ、境内の静けさ——11月30日の一日の終わりを、相模国の一之宮にほど近い八幡さまで迎えた。",
+      "background": "generated",
+      "background_source": "AI-generated Hiratsuka Hachimangu shrine in late November afternoon, vermilion torii gate and honden, golden ginkgo trees, fallen leaves low near the ground, stone monument inscribed Hiratsuka Hachimangu, MUSE on the stone approach holding a Miyako manju souvenir and looking up at the shrine, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
     }
   ]
 }
