@@ -9453,7 +9453,13 @@
           "streetview": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.3046,139.2906"
         }
       ],
-      "avatar_photo": null
+      "avatar_photo": {
+        "file": "photos/muse-oisojoyama-01.jpg",
+        "lat": 35.3046,
+        "lng": 139.2906,
+        "location": "大磯城山公園",
+        "time": "13:02"
+      }
     }
   ]
 }
