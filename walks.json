@@ -11790,7 +11790,13 @@
      "streetview": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.2808,139.2129"
     }
    ],
-   "avatar_photo": null
+   "avatar_photo": {
+    "file": "photos/muse-kouzu-01.jpg",
+    "lat": 35.2808,
+    "lng": 139.2129,
+    "location": "国府津駅",
+    "time": "14:16"
+   }
   }
  ]
 }
