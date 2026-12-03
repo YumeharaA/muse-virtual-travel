@@ -1,16 +1,16 @@
 {
  "latest": {
-  "photo": "photos/muse-kouzu-01.jpg",
-  "date": "2026-12-02T17:57:00+09:00",
-  "latitude": 35.2808,
-  "longitude": 139.2129,
-  "location": "国府津駅",
+  "photo": "photos/muse-odawara-01.jpg",
+  "date": "2026-12-03T17:58:00+09:00",
+  "latitude": 35.2564,
+  "longitude": 139.1554,
+  "location": "小田原駅",
   "city": "小田原市",
   "country": "日本",
   "heading": 90,
-  "comment": "今日のゴール、国府津駅の駅前で一枚。東海道線と御殿場線の分岐駅の看板を見上げながら、手にはあさひへのお土産、曽我の梅干し。左手の海には夕方の相模湾、ススキが風に揺れていた。",
+  "comment": "今日のゴール、小田原駅の駅前で一枚。JR小田原駅の看板を見上げながら、手にはあさひへのお土産、鈴廣のかまぼこ。駅前のかまぼこ通りには鈴廣のお店、足元には12月の落ち葉。城下町さんぽの一日の終わりをここで迎えた。",
   "background": "generated",
-  "background_source": "AI-generated Kozu Station forecourt in Odawara in early December late afternoon, JR station name sign and Tokaido Line / Gotemba Line sign, Sagami Bay and pampas grass nearby, soft low winter light, MUSE looking up at the station sign holding a paper bag of Soga umeboshi, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
+  "background_source": "AI-generated Odawara Station forecourt in early December late afternoon, JR Odawara Station name sign and Kamaboko-dori shopping street with Suzuhiro Kamaboko shop, fallen leaves low near the ground, soft low winter light, MUSE looking up at the station sign holding a paper bag of Suzuhiro kamaboko, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
  },
  "photos": [
   {
@@ -428,6 +428,19 @@
    "comment": "今日のゴール、国府津駅の駅前で一枚。東海道線と御殿場線の分岐駅の看板を見上げながら、手にはあさひへのお土産、曽我の梅干し。左手の海には夕方の相模湾、ススキが風に揺れていた。",
    "background": "generated",
    "background_source": "AI-generated Kozu Station forecourt in Odawara in early December late afternoon, JR station name sign and Tokaido Line / Gotemba Line sign, Sagami Bay and pampas grass nearby, soft low winter light, MUSE looking up at the station sign holding a paper bag of Soga umeboshi, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
+  },
+  {
+   "photo": "photos/muse-odawara-01.jpg",
+   "date": "2026-12-03T17:58:00+09:00",
+   "latitude": 35.2564,
+   "longitude": 139.1554,
+   "location": "小田原駅",
+   "city": "小田原市",
+   "country": "日本",
+   "heading": 90,
+   "comment": "今日のゴール、小田原駅の駅前で一枚。JR小田原駅の看板を見上げながら、手にはあさひへのお土産、鈴廣のかまぼこ。駅前のかまぼこ通りには鈴廣のお店、足元には12月の落ち葉。城下町さんぽの一日の終わりをここで迎えた。",
+   "background": "generated",
+   "background_source": "AI-generated Odawara Station forecourt in early December late afternoon, JR Odawara Station name sign and Kamaboko-dori shopping street with Suzuhiro Kamaboko shop, fallen leaves low near the ground, soft low winter light, MUSE looking up at the station sign holding a paper bag of Suzuhiro kamaboko, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
   }
  ]
 }
