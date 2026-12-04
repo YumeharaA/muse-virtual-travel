@@ -1,16 +1,16 @@
 {
  "latest": {
-  "photo": "photos/muse-odawara-01.jpg",
-  "date": "2026-12-03T17:58:00+09:00",
-  "latitude": 35.2564,
-  "longitude": 139.1554,
-  "location": "小田原駅",
+  "photo": "photos/muse-nebukawa-01.jpg",
+  "date": "2026-12-04T17:58:00+09:00",
+  "latitude": 35.2053,
+  "longitude": 139.1315,
+  "location": "根府川駅",
   "city": "小田原市",
   "country": "日本",
   "heading": 90,
-  "comment": "今日のゴール、小田原駅の駅前で一枚。JR小田原駅の看板を見上げながら、手にはあさひへのお土産、鈴廣のかまぼこ。駅前のかまぼこ通りには鈴廣のお店、足元には12月の落ち葉。城下町さんぽの一日の終わりをここで迎えた。",
+  "comment": "今日のゴール、根府川駅のホームで一枚。目の前に広がる相模湾を眺めながら、手にはあさひへのお土産、根府川みかん。夕方の光に染まる海と、ホームに散った落ち葉。海沿いさんぽの一日の終わりをここで迎えた。",
   "background": "generated",
-  "background_source": "AI-generated Odawara Station forecourt in early December late afternoon, JR Odawara Station name sign and Kamaboko-dori shopping street with Suzuhiro Kamaboko shop, fallen leaves low near the ground, soft low winter light, MUSE looking up at the station sign holding a paper bag of Suzuhiro kamaboko, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
+  "background_source": "AI-generated Nebukawa Station platform in Odawara in early December late afternoon, view of Sagami Bay from the platform, JR Nebukawa Station sign, fallen leaves low near the ground, soft low winter light, MUSE looking out at the sea holding a paper bag of Nebukawa mikan oranges, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
  },
  "photos": [
   {
@@ -441,6 +441,19 @@
    "comment": "今日のゴール、小田原駅の駅前で一枚。JR小田原駅の看板を見上げながら、手にはあさひへのお土産、鈴廣のかまぼこ。駅前のかまぼこ通りには鈴廣のお店、足元には12月の落ち葉。城下町さんぽの一日の終わりをここで迎えた。",
    "background": "generated",
    "background_source": "AI-generated Odawara Station forecourt in early December late afternoon, JR Odawara Station name sign and Kamaboko-dori shopping street with Suzuhiro Kamaboko shop, fallen leaves low near the ground, soft low winter light, MUSE looking up at the station sign holding a paper bag of Suzuhiro kamaboko, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
+  },
+  {
+   "photo": "photos/muse-nebukawa-01.jpg",
+   "date": "2026-12-04T17:58:00+09:00",
+   "latitude": 35.2053,
+   "longitude": 139.1315,
+   "location": "根府川駅",
+   "city": "小田原市",
+   "country": "日本",
+   "heading": 90,
+   "comment": "今日のゴール、根府川駅のホームで一枚。目の前に広がる相模湾を眺めながら、手にはあさひへのお土産、根府川みかん。夕方の光に染まる海と、ホームに散った落ち葉。海沿いさんぽの一日の終わりをここで迎えた。",
+   "background": "generated",
+   "background_source": "AI-generated Nebukawa Station platform in Odawara in early December late afternoon, view of Sagami Bay from the platform, JR Nebukawa Station sign, fallen leaves low near the ground, soft low winter light, MUSE looking out at the sea holding a paper bag of Nebukawa mikan oranges, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
   }
  ]
 }
