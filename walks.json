@@ -22574,7 +22574,13 @@
           "streetview": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.14497,139.07161"
         }
       ],
-      "avatar_photo": null
+      "avatar_photo": {
+        "file": "photos/muse-yugawara-manyo-01.jpg",
+        "lat": 35.14497,
+        "lng": 139.07161,
+        "location": "万葉公園",
+        "time": "16:21"
+      }
     }
   ]
 }
