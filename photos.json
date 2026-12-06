@@ -1,16 +1,16 @@
 {
   "latest": {
-    "photo": "photos/muse-yugawara-manyo-01.jpg",
-    "date": "2026-12-05T16:21:00+09:00",
-    "latitude": 35.14497,
-    "longitude": 139.07161,
-    "location": "万葉公園",
-    "city": "湯河原町",
+    "photo": "photos/muse-atami-sunbeach-01.jpg",
+    "date": "2026-12-06T18:00:00+09:00",
+    "latitude": 35.0982401,
+    "longitude": 139.0768609,
+    "location": "熱海サンビーチ",
+    "city": "熱海市",
     "country": "日本",
     "heading": 90,
-    "comment": "今日のゴール、万葉公園の足湯・独歩の湯で一枚。歩いた足を温めながら、横にはあさひへのお土産の入浴剤と、蒸したての温泉まんじゅう。紅葉の舞う湯気のなかで、一日の終わりをここで迎えた。",
+    "comment": "今日のゴール、熱海サンビーチで一枚。砂浜に座って相模湾を眺めながら、横にはあさひへのお土産の熱海プリン。12月6日の一日の終わりを、海辺で迎えた。",
     "background": "generated",
-    "background_source": "AI-generated Manyo Park foot bath (Doppo no Yu) in Yugawara Onsen in early December late afternoon, maple leaves low near the ground, soft low winter light, MUSE sitting at the foot bath soaking her feet, a paper bag of Yugawara onsen bath salts and a steamed onsen manju beside her, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
+    "background_source": "AI-generated Atami Sun Beach in early December late afternoon, sandy beach with gentle waves, sea and Atami coastline, fallen leaves low near the ground, soft low winter light, MUSE sitting on the sand at the water's edge looking out at the sea, a paper bag of Atami pudding and a glass jar of pudding beside her, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
   },
   "photos": [
     {
@@ -467,6 +467,19 @@
       "comment": "今日のゴール、万葉公園の足湯・独歩の湯で一枚。歩いた足を温めながら、横にはあさひへのお土産の入浴剤と、蒸したての温泉まんじゅう。紅葉の舞う湯気のなかで、一日の終わりをここで迎えた。",
       "background": "generated",
       "background_source": "AI-generated Manyo Park foot bath (Doppo no Yu) in Yugawara Onsen in early December late afternoon, maple leaves low near the ground, soft low winter light, MUSE sitting at the foot bath soaking her feet, a paper bag of Yugawara onsen bath salts and a steamed onsen manju beside her, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
+    },
+    {
+      "photo": "photos/muse-atami-sunbeach-01.jpg",
+      "date": "2026-12-06T18:00:00+09:00",
+      "latitude": 35.0982401,
+      "longitude": 139.0768609,
+      "location": "熱海サンビーチ",
+      "city": "熱海市",
+      "country": "日本",
+      "heading": 90,
+      "comment": "今日のゴール、熱海サンビーチで一枚。砂浜に座って相模湾を眺めながら、横にはあさひへのお土産の熱海プリン。12月6日の一日の終わりを、海辺で迎えた。",
+      "background": "generated",
+      "background_source": "AI-generated Atami Sun Beach in early December late afternoon, sandy beach with gentle waves, sea and Atami coastline, fallen leaves low near the ground, soft low winter light, MUSE sitting on the sand at the water's edge looking out at the sea, a paper bag of Atami pudding and a glass jar of pudding beside her, face generated (no paste) in anime style (inspired by the location; not a Google Street View image)"
     }
   ]
 }
