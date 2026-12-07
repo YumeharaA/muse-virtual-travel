@@ -27220,7 +27220,13 @@
      "streetview": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.097261,139.060542"
     }
    ],
-   "avatar_photo": null
+   "avatar_photo": {
+    "file": "photos/muse-atami-heiwadori-01.jpg",
+    "lat": 35.1033392,
+    "lng": 139.0790344,
+    "location": "平和通り商店街",
+    "time": "12:16"
+   }
   }
  ]
 }
