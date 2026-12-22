@@ -2,8 +2,8 @@
   "service": "Muse",
   "plan": "free",
   "weekly": {
-    "used_percent": 20,
-    "left_percent": 80,
+    "used_percent": 21,
+    "left_percent": 79,
     "resets_at": "2026-12-26T10:20:00+09:00",
     "resets_in_days": 4,
     "resets_label": "Resets in 4日"
@@ -12,6 +12,6 @@
     "used_percent": 0,
     "left": "28B tokens left"
   },
-  "updated_at": "2026-12-22T21:20:20+09:00",
-  "updated_label": "Updated 12/22 21:20"
+  "updated_at": "2026-12-22T22:20:27+09:00",
+  "updated_label": "Updated 12/22 22:20"
 }
