@@ -5,13 +5,13 @@
     "used_percent": 69,
     "left_percent": 31,
     "resets_at": "2026-12-26T01:20:00+09:00",
-    "resets_in_days": 2,
-    "resets_label": "Resets in 2日"
+    "resets_in_days": 1,
+    "resets_label": "Resets in 1日"
   },
   "additional_tokens": {
     "used_percent": 0,
-    "left": ""
+    "left": "31B tokens left"
   },
-  "updated_at": "2026-12-25T00:34:28+09:00",
-  "updated_label": "Updated 12/25 00:34"
+  "updated_at": "2026-12-25T04:56:00+09:00",
+  "updated_label": "Updated 12/25 04:56"
 }
